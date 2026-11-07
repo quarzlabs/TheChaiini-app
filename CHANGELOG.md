@@ -2,6 +2,18 @@
 
 Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/AlchemyLabAgents/TheChaiini-app/releases).
 
+## 0.6.3 · 7 nov 2026
+- Élite: nueva sección «Tu legado». Eliges al fundador y ves su legado por generaciones, con quien entró en la familia por amor.
+- «Tu legado en cifras»: generaciones, descendientes, bodas, adopciones, hogares, mascotas, fondos, carreras y la mejor habilidad de la familia.
+- El libro del legado en PDF, con portada y un capítulo por generación, en tres temas: Clásico, Jardín y Medianoche.
+- Biblioteca de fotos: la app guarda una copia de cada retrato y foto de familia que encuentra en el juego, y los sigue mostrando aunque el juego vacíe su caché.
+- «Recoger fotos de otra carpeta» (en Juego y carpetas): suma las fotos de otro ordenador de casa.
+- Las fotos de las 205 familias del juego se guardan solas en tu biblioteca.
+- 212 caras de Sims de 83 familias del juego vienen ya puestas en el árbol y las fichas.
+- Círculos de cara más grandes, con el pelo y la barbilla enteros.
+- «Caras de la familia», en la ficha: la app marca las cabezas de la foto de familia, tú eliges de quién es cada una y la cara se queda para siempre (las de las familias del juego valen en todas tus partidas).
+- Guardar en PDF ya no se queda esperando si la ventana está minimizada.
+
 ## 0.6.2 · 7 nov 2026
 - Más Sims con su cara: la app lee también los retratos que guardan las versiones recientes del juego y recorta la cabeza para el árbol y la ficha.
 - En la ficha, los botones y etiquetas se leen bien aunque detrás esté la foto de la familia.
