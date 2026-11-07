@@ -4,7 +4,7 @@ Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publi
 
 ## 0.5.4 · 6 nov 2026
 - Logo oficial de TheChaiini en el menú lateral.
-- La pantalla de cuenta da la «Bienvenidos a TheChaiini».
+- La pantalla de cuenta ahora dice «Bienvenidos a TheChaiini».
 
 ## 0.5.3 · 6 nov 2026
 - Nueva paleta lavanda y vino en toda la app y en el instalador.
