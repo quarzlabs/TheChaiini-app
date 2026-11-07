@@ -2,6 +2,11 @@
 
 Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/AlchemyLabAgents/TheChaiini-app/releases).
 
+## 0.6.0 · 7 nov 2026
+- Licencia firmada por el servidor: tu plan queda protegido y no se puede cambiar a mano en el ordenador.
+- Sin conexión, la app sigue funcionando hasta 30 días desde la última comprobación.
+- Al abrirla con conexión, la app renueva tu licencia sola.
+
 ## 0.5.5 · 7 nov 2026
 - Relaciones más claras: solo se muestran amistad, romance y amistad con mascotas, sin barras sin nombre.
 - Ninguna pantalla muestra ya números internos del juego.
