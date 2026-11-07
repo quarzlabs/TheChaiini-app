@@ -2,6 +2,11 @@
 
 Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/AlchemyLabAgents/TheChaiini-app/releases).
 
+## 0.6.5 · 8 nov 2026
+- Ordenadores vinculados: al entrar con el código del correo, este ordenador queda registrado en tu cuenta. En la web (Mi perfil › Ordenadores con la app) puedes desvincular cualquiera: su app pierde la sesión y la licencia. Salir de la cuenta también lo desvincula.
+- Subir a la web con cola: lo que pides subir se guarda en tu ordenador y se envía por HTTPS; si no hay conexión, se reintenta solo (a los 30 s, 2 min, 10 min, 30 min y cada 2 h), aunque cierres la app.
+- La cuenta de la app muestra tus ordenadores con la app.
+
 ## 0.6.4 · 7 nov 2026
 - Importación más segura: la app espera a que el juego termine de guardar y lee siempre una copia propia, nunca el archivo del juego a medio escribir.
 - Élite: si un guardado automático no se puede leer a la primera, se reintenta solo a los 10 y a los 30 segundos.
