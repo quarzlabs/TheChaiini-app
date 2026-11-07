@@ -2,6 +2,15 @@
 
 Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/AlchemyLabAgents/TheChaiini-app/releases).
 
+## 0.6.2 · 7 nov 2026
+- Más Sims con su cara: la app lee también los retratos que guardan las versiones recientes del juego y recorta la cabeza para el árbol y la ficha.
+- En la ficha, los botones y etiquetas se leen bien aunque detrás esté la foto de la familia.
+
+## 0.6.1 · 7 nov 2026
+- Guarda en PDF la ficha completa de un Sim: resumen, familia, rasgos y gustos, carrera y habilidades, relaciones y tus notas.
+- Guarda en PDF el árbol familiar tal como lo ves, con retratos y líneas, en una página apaisada.
+- La ventana de la app arranca con el fondo de la marca, sin destello claro.
+
 ## 0.6.0 · 7 nov 2026
 - Licencia firmada por el servidor: tu plan queda protegido y no se puede cambiar a mano en el ordenador.
 - Sin conexión, la app sigue funcionando hasta 30 días desde la última comprobación.
