@@ -2,6 +2,18 @@
 
 Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/AlchemyLabAgents/TheChaiini-app/releases).
 
+## 0.6.4 · 7 nov 2026
+- Importación más segura: la app espera a que el juego termine de guardar y lee siempre una copia propia, nunca el archivo del juego a medio escribir.
+- Élite: si un guardado automático no se puede leer a la primera, se reintenta solo a los 10 y a los 30 segundos.
+- Los Sims fallecidos salen con su retrato en blanco y negro, y los fantasmas, translúcidos y con un halo verde agua, en el árbol, la ficha y el libro del legado.
+- Los Sims sin foto muestran sus iniciales en lugar de una silueta genérica.
+- La app lee de tu partida solo los datos que usa: el mapa de campos de Élite pesa la mitad.
+- Las caras del árbol salen al momento: cada recorte se guarda la primera vez, y las fotos de familia ya no se analizan en cada arranque.
+- El árbol de la app y el de la web son ahora el mismo.
+- Élite: la ficha dice de qué mundo es cada Sim (Willow Creek, San Myshuno…). Se ve al volver a importar la partida.
+- «Caras de la familia» encuentra también las cabezas de los fantasmas, y deja poner la cara a los familiares fallecidos.
+- Tus caras viajan: en «Juego y carpetas» puedes guardarlas en un archivo y cargarlas en la app de otro ordenador.
+
 ## 0.6.3 · 7 nov 2026
 - Élite: nueva sección «Tu legado». Eliges al fundador y ves su legado por generaciones, con quien entró en la familia por amor.
 - «Tu legado en cifras»: generaciones, descendientes, bodas, adopciones, hogares, mascotas, fondos, carreras y la mejor habilidad de la familia.
