@@ -2,6 +2,10 @@
 
 Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/AlchemyLabAgents/TheChaiini-app/releases).
 
+## 0.5.5 · 7 nov 2026
+- Relaciones más claras: solo se muestran amistad, romance y amistad con mascotas, sin barras sin nombre.
+- Ninguna pantalla muestra ya números internos del juego.
+
 ## 0.5.4 · 6 nov 2026
 - Logo oficial de TheChaiini en el menú lateral.
 - La pantalla de cuenta ahora dice «Bienvenidos a TheChaiini».
