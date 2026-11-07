@@ -1,0 +1,27 @@
+name: He encontrado un error
+description: Algo no funciona como esperabas en la app de escritorio.
+labels: [error]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Versión de la app
+      description: Aparece abajo a la izquierda, en el menú lateral.
+      placeholder: "0.5.4"
+    validations:
+      required: true
+  - type: textarea
+    id: que
+    attributes:
+      label: Qué ha pasado
+      description: Cuéntanos qué hacías y qué esperabas que pasara. Si puedes, añade una captura.
+    validations:
+      required: true
+  - type: dropdown
+    id: juego
+    attributes:
+      label: Dónde tienes Los Sims 4
+      options: [Steam, EA app, Origin, Otro]
+  - type: markdown
+    attributes:
+      value: "No adjuntes tu partida guardada si no te la pedimos: puede contener datos personales."

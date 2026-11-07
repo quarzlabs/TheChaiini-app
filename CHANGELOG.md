@@ -1,0 +1,40 @@
+# Historial de versiones
+
+Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/AlchemyLabAgents/TheChaiini-app/releases).
+
+## 0.5.4 · 6 nov 2026
+- Logo oficial de TheChaiini en el menú lateral.
+- La pantalla de cuenta da la «Bienvenidos a TheChaiini».
+
+## 0.5.3 · 6 nov 2026
+- Nueva paleta lavanda y vino en toda la app y en el instalador.
+- Cabecera de cada ficha con un color según la etapa de vida del Sim.
+
+## 0.5.2 · 6 nov 2026
+- Historial con carreras (empieza, asciende, baja o la deja) y habilidades que suben de nivel.
+- Cronología de lecturas que detecta «Guardar como» y vueltas a una partida anterior.
+- Nombres de las carreras especiales: Detective, Universidad, Pequeño negocio, Naturópata, Noble…
+- Las fotos de familia más grandes ya se recortan bien.
+- Los Sims internos de algunos mods ya no aparecen en el árbol ni en las listas.
+
+## 0.5.0 – 0.5.1 · 6 nov 2026
+- Nueva identidad de TheChaiini con su exploradora alienígena: bienvenida ilustrada, icono de Windows y árbol vacío.
+
+## 0.4.0 – 0.4.1 · 5–6 nov 2026
+- Foto oficial de cada familia prediseñada y retrato automático cuando hay un solo Sim en la foto.
+- «Elegir su cara en la foto de familia» con un clic.
+- Foto de familia en la lista de hogares y nombres de hogar sin claves internas.
+
+## 0.3.0 – 0.3.1 · 5 nov 2026
+- Nombres reales en el idioma de tu juego: rasgos, gustos y aversiones, carreras, habilidades con su nivel y aspiraciones.
+- Nombre de cada partida en vez del número de ranura y retratos de la caché del juego.
+- Los nombres se preparan en segundo plano y se rehacen solos si el juego se actualiza.
+
+## 0.2.0 · 5 nov 2026
+- Ficha de cada Sim en una ventana con pestañas: resumen, familia, rasgos y gustos, carrera y habilidades, relaciones y notas.
+- Foto propia por Sim y menú plegable que recuerda la partida abierta.
+
+## 0.1.0 · 5 nov 2026
+- Primera versión: lee tu partida en tu ordenador y muestra árbol, fichas, historial y relaciones.
+- Subir una familia a tu universo de la web.
+- Instalador con asistente.
