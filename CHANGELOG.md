@@ -2,6 +2,11 @@
 
 Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/AlchemyLabAgents/TheChaiini-app/releases).
 
+## 0.6.14 · 8 nov 2026
+- Un punto en el icono de Cuenta avisa de que hay versión nueva, también con el menú plegado.
+- El árbol se compacta en ventanas estrechas para ver más familia de un vistazo.
+- Si tienes la 0.6.13, esta versión ya te llega desde la propia app.
+
 ## 0.6.13 · 8 nov 2026
 - La app se actualiza desde dentro: descarga sola la versión nueva, comprueba que es nuestra y te deja instalarla con «Reiniciar y actualizar». Empieza a funcionar con la versión siguiente a esta.
 - Nueva pantalla Cuenta: tu plan, tus ordenadores, la privacidad, las copias de seguridad y las actualizaciones, juntos.
