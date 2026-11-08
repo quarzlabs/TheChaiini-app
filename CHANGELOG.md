@@ -2,6 +2,9 @@
 
 Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/AlchemyLabAgents/TheChaiini-app/releases).
 
+## 0.6.12 · 8 nov 2026
+- Historia de cada familia: en la ficha y en la lista de Hogares aparece el texto que guarda el juego, tal cual. Si la familia no tiene, no se inventa nada. En las partidas ya importadas se ve al volver a importarlas.
+
 ## 0.6.11 · 8 nov 2026
 - En la lista de Hogares, pulsa la foto de una familia para verla en grande.
 - El menú lateral ahora es automático: en reposo solo muestra los iconos y se despliega al acercar el ratón. Con las tres rayas lo dejas siempre abierto.
