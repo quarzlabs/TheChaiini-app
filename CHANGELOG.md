@@ -2,6 +2,11 @@
 
 Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/AlchemyLabAgents/TheChaiini-app/releases).
 
+## 0.6.15 · 8 nov 2026
+- Sin conexión, la app ya no pierde tu licencia cuando caduca la sesión: sigue funcionando hasta 30 días.
+- Si la fecha de tu ordenador está mal, la app recibe igualmente tu licencia al conectarse.
+- «Enviar un fallo» ya no se pierde cuando el reloj del ordenador va adelantado.
+
 ## 0.6.14 · 8 nov 2026
 - Un punto en el icono de Cuenta avisa de que hay versión nueva, también con el menú plegado.
 - El árbol se compacta en ventanas estrechas para ver más familia de un vistazo.
