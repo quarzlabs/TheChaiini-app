@@ -2,6 +2,12 @@
 
 Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/AlchemyLabAgents/TheChaiini-app/releases).
 
+## 0.6.13 · 8 nov 2026
+- La app se actualiza desde dentro: descarga sola la versión nueva, comprueba que es nuestra y te deja instalarla con «Reiniciar y actualizar». Empieza a funcionar con la versión siguiente a esta.
+- Nueva pantalla Cuenta: tu plan, tus ordenadores, la privacidad, las copias de seguridad y las actualizaciones, juntos.
+- Historia de las dinastías: en la ficha de sus miembros y en Hogares, con el texto que guarda el juego. Se queda en tu ordenador.
+- Retratos más grandes en el árbol y miniaturas de las familias sin la franja negra.
+
 ## 0.6.12 · 8 nov 2026
 - Historia de cada familia: en la ficha y en la lista de Hogares aparece el texto que guarda el juego, tal cual. Si la familia no tiene, no se inventa nada. En las partidas ya importadas se ve al volver a importarlas.
 
