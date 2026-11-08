@@ -2,6 +2,12 @@
 
 Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/AlchemyLabAgents/TheChaiini-app/releases).
 
+## 0.6.7 · 8 nov 2026
+- El árbol enseña todos los antepasados que guarda la partida (tatarabuelos y más arriba, como el árbol del juego) y se centra solo en el Sim elegido.
+- Lazos en cada Sim del árbol, con iconos: anillos (casados), anillos separados (divorcio), ramo (prometidos), corazón (novios), corazón roto (ex), diablillo (amante) y estrella (mejores amigos). Pasa el ratón para ver con quién y pulsa para abrir su ficha. Ex, divorcios, amantes y mejores amigos son de Élite.
+- En la ficha, pulsa la foto de la familia para verla en grande.
+- Parentescos más precisos en el árbol: madrastra o padrastro, hermano o hermana y medio hermano o media hermana, según el género de cada Sim.
+
 ## 0.6.6 · 8 nov 2026
 - Al abrir una partida, el árbol empieza en la familia que estás jugando (el hogar activo del guardado). En partidas ya importadas se verá al volver a leerlas; mientras, se usa tu familia jugada con más miembros.
 - Pulsa el retrato de la ficha para verlo en grande. Con el botón discreto ⚙ puedes cambiar el fondo, el brillo, el contraste, la saturación y el encuadre; se guarda solo y se ve en el árbol, la ficha y el legado.
