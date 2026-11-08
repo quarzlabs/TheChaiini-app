@@ -2,6 +2,16 @@
 
 Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/AlchemyLabAgents/TheChaiini-app/releases).
 
+## 0.6.9 · 8 nov 2026
+- Bienvenida guiada: con «Mis partidas» vacía, «Tus primeros pasos» te explica qué se lee y abre tu partida más reciente en el árbol de tu familia.
+- Ficha: nueva pestaña «Cronología» con cumpleaños, mudanzas, hijos, ascensos y habilidades entre lecturas, y la marca de qué viene del juego y qué has escrito tú.
+- Árbol: transición suave al cambiar de Sim, manejo con teclado (flechas, Intro, C e Inicio), buscador que distingue Sims con el mismo nombre y familias muy grandes sin que se pierda el Sim del centro («Ver los N»).
+- Cambiar de plan ya no borra lecturas: con Pro ves las 5 últimas y al volver a Élite reaparecen todas.
+- Subir a la web sin duplicados, aunque subas desde otro ordenador.
+- Copia de seguridad y restauración en «Juego y carpetas», y aviso en el menú cuando hay una versión nueva.
+- «Animaciones y sonidos»: menos movimiento y sonidos suaves opcionales.
+- Más robusta: escrituras seguras en el disco, una red de seguridad si una pantalla falla y Electron 45.
+
 ## 0.6.8 · 8 nov 2026
 - Nuevo botón «Enviar un fallo» en el menú: cuéntanos qué ha pasado y nos llega con la versión de la app y la pantalla en la que estabas. Tu partida no se envía.
 - Los Sims sin familia en la partida (compañeros de piso, Sims que viven solos con amigos) ya no dejan el árbol vacío: se ven quienes viven con ellos y sus lazos.
