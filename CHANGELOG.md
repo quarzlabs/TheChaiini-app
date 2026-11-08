@@ -2,6 +2,11 @@
 
 Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/AlchemyLabAgents/TheChaiini-app/releases).
 
+## 0.6.6 · 8 nov 2026
+- Al abrir una partida, el árbol empieza en la familia que estás jugando (el hogar activo del guardado). En partidas ya importadas se verá al volver a leerlas; mientras, se usa tu familia jugada con más miembros.
+- Pulsa el retrato de la ficha para verlo en grande. Con el botón discreto ⚙ puedes cambiar el fondo, el brillo, el contraste, la saturación y el encuadre; se guarda solo y se ve en el árbol, la ficha y el legado.
+- Los ordenadores vinculados se gestionan ahora en la web en Mi cuenta › Ordenadores.
+
 ## 0.6.5 · 8 nov 2026
 - Ordenadores vinculados: al entrar con el código del correo, este ordenador queda registrado en tu cuenta. En la web (Mi perfil › Ordenadores con la app) puedes desvincular cualquiera: su app pierde la sesión y la licencia. Salir de la cuenta también lo desvincula.
 - Subir a la web con cola: lo que pides subir se guarda en tu ordenador y se envía por HTTPS; si no hay conexión, se reintenta solo (a los 30 s, 2 min, 10 min, 30 min y cada 2 h), aunque cierres la app.
