@@ -2,6 +2,10 @@
 
 Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/AlchemyLabAgents/TheChaiini-app/releases).
 
+## 0.6.11 · 8 nov 2026
+- En la lista de Hogares, pulsa la foto de una familia para verla en grande.
+- El menú lateral ahora es automático: en reposo solo muestra los iconos y se despliega al acercar el ratón. Con las tres rayas lo dejas siempre abierto.
+
 ## 0.6.10 · 8 nov 2026
 - Copias de seguridad más seguras: ya no incluyen la sesión de tu cuenta (en otro ordenador vuelves a entrar con el código del correo). Si hiciste una copia con la 0.6.9, bórrala y haz una nueva.
 - Cada copia va en su propia carpeta y solo cuenta cuando está completa: si se corta o falta espacio, no queda nada a medias.
