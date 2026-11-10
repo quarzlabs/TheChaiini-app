@@ -2,6 +2,12 @@
 
 Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/AlchemyLabAgents/TheChaiini-app/releases).
 
+## 0.6.17 · 10 nov 2026
+- Con Pro, el árbol y la ficha muestran también ex, divorcios, amantes y mejores amigos de cada Sim, cada uno con su icono.
+- «Amante en secreto» sale tal como lo marca el juego. Si el juego no lo marca pero lo parece, el icono va con borde discontinuo y un «?».
+- La pestaña Familia de la ficha reúne todas las parejas y lazos de cada Sim, y añade un grupo de mejores amigos.
+- En Rasgos ya no se repite «Marca del juego»: las marcas internas sin nombre solo se cuentan.
+
 ## 0.6.16 · 10 nov 2026
 - Los antepasados del árbol salen con su nombre y su retrato del juego. Los que el juego no nombra aparecen como «Nombre desconocido».
 - En una partida recién creada ya se ven las parejas en el árbol.
