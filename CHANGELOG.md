@@ -2,6 +2,15 @@
 
 Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/AlchemyLabAgents/TheChaiini-app/releases).
 
+## 0.6.16 · 10 nov 2026
+- Los antepasados del árbol salen con su nombre y su retrato del juego. Los que el juego no nombra aparecen como «Nombre desconocido».
+- En una partida recién creada ya se ven las parejas en el árbol.
+- Caras de las familias del juego corregidas. Ahora funcionan con el juego en cualquier idioma.
+- Si un Sim ha cambiado de etapa desde la foto de su familia, no se usa esa cara antigua y la ficha te dice cómo conseguir la nueva.
+- El retrato real del juego va por delante de la cara recortada de la foto de familia.
+- Nuevo: recorta el retrato de un Sim desde una captura de pantalla del juego, con más resolución.
+- Nitidez en los ajustes de imagen, también en la foto de la familia en grande.
+
 ## 0.6.15 · 8 nov 2026
 - Sin conexión, la app ya no pierde tu licencia cuando caduca la sesión: sigue funcionando hasta 30 días.
 - Si la fecha de tu ordenador está mal, la app recibe igualmente tu licencia al conectarse.
