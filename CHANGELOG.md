@@ -2,6 +2,9 @@
 
 Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/AlchemyLabAgents/TheChaiini-app/releases).
 
+## 0.6.18 · 11 nov 2026
+- Preparada para el cambio de casa: las descargas de TheChaiini pasarán a la cuenta de Quarz Labs en GitHub y la app seguirá encontrando las versiones nuevas sola.
+
 ## 0.6.17 · 10 nov 2026
 - Con Pro, el árbol y la ficha muestran también ex, divorcios, amantes y mejores amigos de cada Sim, cada uno con su icono.
 - «Amante en secreto» sale tal como lo marca el juego. Si el juego no lo marca pero lo parece, el icono va con borde discontinuo y un «?».
