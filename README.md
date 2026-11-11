@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/AlchemyLabAgents/TheChaiini-app/releases"><img alt="Descargar para Windows" src="https://img.shields.io/badge/Descargar-Windows-7A1F4E?style=for-the-badge&logo=windows&logoColor=white"></a>
+  <a href="https://github.com/quarzlabs/TheChaiini-app/releases"><img alt="Descargar para Windows" src="https://img.shields.io/badge/Descargar-Windows-7A1F4E?style=for-the-badge&logo=windows&logoColor=white"></a>
   <a href="https://www.thechaiini.com"><img alt="Web" src="https://img.shields.io/badge/thechaiini.com-B9A6FF?style=for-the-badge&logoColor=2A0E1F"></a>
 </p>
 
 <p align="center">
-  <img alt="Versión" src="https://img.shields.io/github/v/release/AlchemyLabAgents/TheChaiini-app?include_prereleases&label=versi%C3%B3n&color=7C5CD6">
+  <img alt="Versión" src="https://img.shields.io/github/v/release/quarzlabs/TheChaiini-app?include_prereleases&label=versi%C3%B3n&color=7C5CD6">
   <img alt="Windows 10 y 11" src="https://img.shields.io/badge/Windows-10%20%C2%B7%2011-2A0E1F">
   <img alt="Sin conexión" src="https://img.shields.io/badge/funciona-sin%20conexi%C3%B3n-6B5161">
 </p>
@@ -42,7 +42,7 @@ Tu partida no sale de tu PC: no se sube a ningún sitio y la app funciona sin co
 
 ## Descargar e instalar
 
-1. Ve a **[Releases](https://github.com/AlchemyLabAgents/TheChaiini-app/releases)** y descarga `TheChaiini-<versión>-instalador.exe`.
+1. Ve a **[Releases](https://github.com/quarzlabs/TheChaiini-app/releases)** y descarga `TheChaiini-<versión>-instalador.exe`.
 2. Ábrelo y sigue el asistente: eliges la carpeta y si quieres acceso en el escritorio.
 3. Entra con tu cuenta de TheChaiini. Te llegará un código de 6 dígitos por correo.
 4. La app encuentra tu juego y tus partidas (Steam, EA app u Origin). Si los tienes en otro sitio, puedes elegirlos a mano.
@@ -108,7 +108,7 @@ El código de la app es privado. Aquí se publican el instalador, sus huellas y 
 <details>
 <summary><b>He encontrado un error</b></summary>
 
-Abre un [issue](https://github.com/AlchemyLabAgents/TheChaiini-app/issues) o escríbenos desde [thechaiini.com/es/contacto](https://www.thechaiini.com/es/contacto). No adjuntes tu partida si no te la pedimos.
+Abre un [issue](https://github.com/quarzlabs/TheChaiini-app/issues) o escríbenos desde [thechaiini.com/es/contacto](https://www.thechaiini.com/es/contacto). No adjuntes tu partida si no te la pedimos.
 </details>
 
 ## Historial de versiones

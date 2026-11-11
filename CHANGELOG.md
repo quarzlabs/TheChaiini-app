@@ -1,6 +1,6 @@
 # Historial de versiones
 
-Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/AlchemyLabAgents/TheChaiini-app/releases).
+Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/quarzlabs/TheChaiini-app/releases).
 
 ## 0.6.18 · 11 nov 2026
 - Preparada para el cambio de casa: las descargas de TheChaiini pasarán a la cuenta de Quarz Labs en GitHub y la app seguirá encontrando las versiones nuevas sola.
