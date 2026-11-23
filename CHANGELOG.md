@@ -2,6 +2,11 @@
 
 Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/quarzlabs/TheChaiini-app/releases).
 
+## 0.6.19 · 23 nov 2026
+- Tu licencia queda vinculada a cada ordenador: si copias la carpeta de la app a otro PC, ese PC tiene que vincularse aparte.
+- Puedes usar la app en hasta 3 ordenadores por cuenta. Si ya tienes 3, la app te lo dice claramente y te indica cómo desvincular uno desde la web.
+- Sin conexión, atrasar el reloj del ordenador ya no alarga la licencia.
+
 ## 0.6.18 · 11 nov 2026
 - Preparada para el cambio de casa: las descargas de TheChaiini pasarán a la cuenta de Quarz Labs en GitHub y la app seguirá encontrando las versiones nuevas sola.
 
