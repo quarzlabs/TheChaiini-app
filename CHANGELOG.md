@@ -2,6 +2,23 @@
 
 Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/quarzlabs/TheChaiini-app/releases).
 
+## 0.6.22 · 11 dic 2026
+- Primera versión a la venta, para Pro, Élite y Fundador.
+- El instalador está firmado (certificado de firma de código de Certum): Windows ya no muestra «Windows protegió su PC».
+- Instalador renovado: icono de TheChaiini, cabecera y lateral de marca, y el acuerdo de licencia antes de instalar.
+- En «Aplicaciones instaladas» sale como «TheChaiini 0.6.22», de Blanco QuarzLabs.
+
+## 0.6.21 · 2 dic 2026
+- En el árbol, el hijo de una pareja cuelga de una línea que une a sus dos padres, no solo de uno. Si es hijo de otra persona, la línea baja solo desde su padre o su madre.
+- Los hijos de la pareja actual se colocan bajo los dos y los de otra persona a un lado, para que las líneas no se crucen.
+
+## 0.6.20 · 2 dic 2026
+- En el árbol, al lado de cada Sim sale solo su pareja actual: una ex ya no aparece como pareja aunque el juego la siga guardando así.
+- Debajo de cada Sim salen solo sus hijos, no los que su pareja tuvo con otros.
+- Cuando los padres de un Sim no son pareja, una línea los une y de ella baja la de su hijo, para que se vea quiénes son sus padres.
+- En la ficha, pestaña Familia, las ex parejas tienen su propio apartado y cada una sale una sola vez.
+- «Tu legado» ya no cuenta a una ex como pareja ni como boda.
+
 ## 0.6.19 · 23 nov 2026
 - Tu licencia queda vinculada a cada ordenador: si copias la carpeta de la app a otro PC, ese PC tiene que vincularse aparte.
 - Puedes usar la app en hasta 3 ordenadores por cuenta. Si ya tienes 3, la app te lo dice claramente y te indica cómo desvincular uno desde la web.
