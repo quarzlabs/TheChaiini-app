@@ -2,6 +2,11 @@
 
 Todas las versiones son para Windows 10 y 11 (64 bits). Cada instalador se publica con su huella SHA-256 en [Releases](https://github.com/quarzlabs/TheChaiini-app/releases).
 
+## 0.7.0 · 11 dic 2026
+- Nueva versión gratis: entra con tu cuenta de TheChaiini sin plan de pago e importa una partida, con su árbol, las caras del juego y la ficha básica de cada Sim (quién es, su hogar y su familia, con tus notas). También puedes subir el árbol a la web.
+- Con Pro, Élite o Fundador se abre todo lo demás al momento, sin volver a importar: rasgos, aspiración, carrera, habilidades, cronología, historial y PDF (y, con Élite, relaciones, «Tu legado» e importación automática).
+- En el menú y en Cuenta se ve tu plan: Gratis, Pro o Élite.
+
 ## 0.6.22 · 11 dic 2026
 - Primera versión a la venta, para Pro, Élite y Fundador.
 - El instalador está firmado (certificado de firma de código de Certum): Windows ya no muestra «Windows protegió su PC».
