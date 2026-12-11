@@ -54,7 +54,7 @@ Tu partida no sale de tu PC: no se sube a ningún sitio y la app funciona sin co
 
 - Windows 10 u 11 de 64 bits.
 - Los Sims 4 instalado en el mismo ordenador. La app lee los textos y las fotos de tu propio juego; no trae nada de EA.
-- Una cuenta de TheChaiini con plan **Pro**, **Élite** o **Fundador** ([planes](https://www.thechaiini.com/es/planes)).
+- Una cuenta de TheChaiini. Sin plan tienes la versión gratis (una partida, su árbol y las fichas básicas); con **Pro**, **Élite** o **Fundador**, todo lo demás ([planes](https://www.thechaiini.com/es/planes)).
 
 ## Comprobar la descarga (SHA-256)
 
