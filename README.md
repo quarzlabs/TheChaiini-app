@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/quarzlabs/TheChaiini-app/releases"><img alt="Descargar para Windows" src="https://img.shields.io/badge/Descargar-Windows-7A1F4E?style=for-the-badge&logo=windows&logoColor=white"></a>
+  <a href="https://www.thechaiini.com/api/descargar"><img alt="Descargar para Windows" src="https://img.shields.io/badge/Descargar-Windows-7A1F4E?style=for-the-badge&logo=windows&logoColor=white"></a>
   <a href="https://www.thechaiini.com"><img alt="Web" src="https://img.shields.io/badge/thechaiini.com-B9A6FF?style=for-the-badge&logoColor=2A0E1F"></a>
 </p>
 
 <p align="center">
-  <img alt="Versión" src="https://img.shields.io/github/v/release/quarzlabs/TheChaiini-app?include_prereleases&label=versi%C3%B3n&color=7C5CD6">
+  <img alt="Versión" src="https://img.shields.io/github/v/release/quarzlabs/TheChaiini-app?label=versi%C3%B3n&color=7C5CD6">
   <img alt="Windows 10 y 11" src="https://img.shields.io/badge/Windows-10%20%C2%B7%2011-2A0E1F">
   <img alt="Sin conexión" src="https://img.shields.io/badge/funciona-sin%20conexi%C3%B3n-6B5161">
 </p>
@@ -42,19 +42,19 @@ Tu partida no sale de tu PC: no se sube a ningún sitio y la app funciona sin co
 
 ## Descargar e instalar
 
-1. Ve a **[Releases](https://github.com/quarzlabs/TheChaiini-app/releases)** y descarga `TheChaiini-<versión>-instalador.exe`.
+1. Descárgala desde **[thechaiini.com](https://www.thechaiini.com/api/descargar)** o desde **[Releases](https://github.com/quarzlabs/TheChaiini-app/releases/latest)**: es el archivo `TheChaiini-<versión>-instalador.exe`.
 2. Ábrelo y sigue el asistente: eliges la carpeta y si quieres acceso en el escritorio.
 3. Entra con tu cuenta de TheChaiini. Te llegará un código de 6 dígitos por correo.
 4. La app encuentra tu juego y tus partidas (Steam, EA app u Origin). Si los tienes en otro sitio, puedes elegirlos a mano.
 
 > [!NOTE]
-> **Windows puede mostrar «Windows protegió su PC».** El instalador todavía no está firmado. Pulsa **Más información → Ejecutar de todas formas**. Antes, si quieres, comprueba la huella como se explica abajo.
+> **El instalador está firmado** por David Blanco con un certificado de firma de código de Certum. Si quieres, comprueba también la huella como se explica abajo.
 
 ### Requisitos
 
 - Windows 10 u 11 de 64 bits.
 - Los Sims 4 instalado en el mismo ordenador. La app lee los textos y las fotos de tu propio juego; no trae nada de EA.
-- Una cuenta de TheChaiini con plan **Pro** o **Élite**. Durante la beta, la app está abierta a los probadores.
+- Una cuenta de TheChaiini con plan **Pro**, **Élite** o **Fundador** ([planes](https://www.thechaiini.com/es/planes)).
 
 ## Comprobar la descarga (SHA-256)
 
@@ -77,7 +77,7 @@ El resultado debe coincidir **exactamente** con el publicado. Si no coincide, no
 | Historial completo entre lecturas | — | ✅ |
 | Importación automática al guardar | — | ✅ |
 
-Todo lo de la web es gratis, para siempre. Precios y detalles en **[thechaiini.com/es/planes](https://www.thechaiini.com/es/planes)**.
+Todo lo de la web es gratis. Precios y detalles en **[thechaiini.com/es/planes](https://www.thechaiini.com/es/planes)**.
 
 ## Privacidad
 
